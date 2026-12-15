@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="vault_service_channel">Vault operations</string>
+    <string name="vault_service_hiding">Moving videos to vault</string>
+    <string name="vault_service_unhiding">Restoring videos from vault</string>
+    <string name="vault_service_cancel">Cancel</string>
+</resources>
